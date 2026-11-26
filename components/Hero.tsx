@@ -267,13 +267,13 @@ export default function Hero() {
                 }}
               >
                 <Image
-                  src="https://res.cloudinary.com/dmhk8m7sa/image/upload/v1780289032/jainishdabgar_brn6dx.jpg"
+                  src="/assets/jainish-dabgar.jpg"
                   alt="Jainish Dabgar — Full-Stack Developer"
                   fill
                   style={{
                     objectFit: "cover",
-                    objectPosition: "center 20%",
-                    filter: "brightness(0.85) contrast(1.1)",
+                    objectPosition: "center 32%",
+                    filter: "brightness(0.9) contrast(1.05)",
                   }}
                   sizes="(max-width: 900px) 100vw, 50vw"
                   priority

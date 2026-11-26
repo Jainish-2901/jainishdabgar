@@ -53,6 +53,26 @@ export const ARCHIVE_PROJECTS: Project[] = [
     source: "https://github.com/Jainish-2901/gallamitra",
   },
   {
+    id: "dabgar-samaj-booklet",
+    category: "Full-Stack",
+    name: "Dabgar Samaj Booklet",
+    desc: "A comprehensive community directory and ecosystem featuring synchronized web portal and React Native Android application support. Engineered to securely store and manage member records, family demographics, and community directories with real-time sync.",
+    tags: ["React.js", "Node.js", "Supabase", "React Native", "Expo", "Tailwind CSS"],
+    img: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80",
+    demo: "https://ahmedabaddabgarsamaj.vercel.app/",
+    source: "https://github.com/ahmedabaddabgarsamaj/ahmedabad-dabgarsamaj-app",
+  },
+  {
+    id: "dab-cric-auction",
+    category: "Full-Stack",
+    name: "Dab Cric Auction",
+    desc: "An IPL-style real-time cricket auction and tournament coordination engine featuring synchronized web and Android app support. Enables anyone to run live player bidding rounds, purse tracking, and team roster management with zero delay.",
+    tags: ["React.js", "Node.js", "Supabase", "React Native", "Expo", "Tailwind CSS"],
+    img: "https://images.unsplash.com/photo-1531415074868-036b1c57e3ce?auto=format&fit=crop&w=800&q=80",
+    demo: "https://dabcricauction.vercel.app/",
+    source: "https://github.com/Jainish-2901/dabcricauction",
+  },
+  {
     id: "mediasaver",
     category: "PYTHON",
     name: "MediaSaver - Social Media Engine",
@@ -121,16 +141,6 @@ export const ARCHIVE_PROJECTS: Project[] = [
     img: "https://res.cloudinary.com/dmhk8m7sa/image/upload/v1780289024/gyanstack-thumbnail_mfnbqv.png",
     demo: null,
     source: "https://github.com/Jainish-2901/gyanstack-thumbnails",
-  },
-  {
-    id: "cric-auction",
-    category: "MERN",
-    name: "CricAuction - Tournament Management System",
-    desc: "A real-time player auction and tournament coordination engine engineered to manage player profiles, budget tracking loops, and team role metrics for cricket leagues without operational overhead.",
-    tags: ["React.js", "Tailwind CSS", "Node.js", "MongoDB", "State Control"],
-    img: "https://res.cloudinary.com/dmhk8m7sa/image/upload/v1780289022/cricauc_g1vouc.png",
-    demo: null,
-    source: "https://github.com/Jainish-2901/CricAuction",
   },
 ];
 

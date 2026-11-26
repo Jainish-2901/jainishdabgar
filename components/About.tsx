@@ -97,10 +97,10 @@ export default function About() {
                   }}
                 >
                   <Image
-                    src="https://res.cloudinary.com/dmhk8m7sa/image/upload/v1780289032/jainishdabgar_brn6dx.jpg"
+                    src="/assets/jainish-dabgar.jpg"
                     alt="Jainish Dabgar"
                     fill
-                    style={{ objectFit: "cover" }}
+                    style={{ objectFit: "cover", objectPosition: "center 34%" }}
                     sizes="80px"
                     priority
                   />
